@@ -1,0 +1,13 @@
+[versions]
+kotlin        = "2.3.0"
+proguard-core = "9.3.2"
+clikt         = "5.1.0"
+junit         = "5.11.4"
+
+[libraries]
+proguard-core  = { module = "com.guardsquare:proguard-core",       version.ref = "proguard-core" }
+clikt          = { module = "com.github.ajalt.clikt:clikt",        version.ref = "clikt" }
+junit-jupiter  = { module = "org.junit.jupiter:junit-jupiter",     version.ref = "junit" }
+
+[plugins]
+kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
